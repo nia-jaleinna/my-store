@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>KalapaTEE</title>
 
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
   <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 
-  <!-- CSS -->
- <link rel="stylesheet" href="./css/styles.css">
-
 </head>
-<body class="body">
 
-  <!-- Navigation -->
-  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom">
+<body class="light-bgcolor">
+
+   <!-- Navigation -->
+  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom fixed-top">
 
     <div class="container body-font">
 
@@ -23,7 +24,7 @@
             <img src="./logo-img/Primary.png" alt="KalapaTEE" class="navbar-logo">
         </a>
 
-        <button class="btn-icon navbar-toggler" type="button"
+        <button class="btn-icon navbar-toggler dark-color" type="button"
             data-bs-toggle="drawer" data-bs-target="#mainNav"
             aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
 
@@ -46,14 +47,20 @@
           <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites</a></li>
-          <li class="nav-item"><a class="nav-link" href="privacy-and-terms.html">Privacy and Terms</a></li>
-          <li class="nav-item"><a class="nav-link" href="settings.html">Settings</a></li>
           <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
+          <li class="nav-item">
+            <a class="nav-link" href="settings.html"> 
+                      <img src="./icon-img/settings-dark.png" 
+                        alt="Settings"
+                        width="50px"
+                        height="50px">
+            </a></li>
         </ul>
       </div>
     </dialog>
   </div>
   </nav>
+
 
     <!-- Hero Section -->
     <header class=" py-3">
@@ -188,7 +195,7 @@
             <!-- Product 3: Everyday Comfort Tee -->
             <div class="product-card product-3">
                 <img src="./images/EverydayComfortTee.png"
-                    alt="Man wearing Everyday Comfort Tee for 499 pesos."
+                    alt="Man wearing Everyday Commfort Tee for 499 pesos."
                     class="img-fluid rounded">
 
                 <div class="product-info">
@@ -278,38 +285,46 @@
 
     </section>
 
- <!-- Footer -->
-    <footer class="site-footer">
 
-        <div class="container">
-            <div class="footer-content">
+<!-- Footer -->
+<footer class="dark-bgcolor px-4 py-8">
+    <div class="container-fluid">
+        <div class="row align-items-center justify-content-center text-center"> 
 
             <!-- Logo and Copyright -->
-            <div class="footer-brand">
-
+            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
                 <img src="./logo-img/Primary (White).png"
-                    alt="KalapaTEE Logo"
-                    class="footer-logo">
-
-                <p class="footer-copyright  text-s footer-font">
-                All Rights Reserved
+                     alt="KalapaTEE Logo"
+                     width="170"
+                     height="auto">
+                <p class="text-xs body-font light-color mb-0 mt-2">
+                    All Rights Reserved
                 </p>
+            </div>
 
+            <!-- Catchphrase -->
+            <div class="col-6 col-md-4 mb-4 mb-md-0">
+                <h5 class="header-font primary-color text-xl">
+                    "From the Sky, to Your Bahay."
+                </h5>
+                <h6 class="body-font light-color text-xs mb-0">
+                    Comfort, creativity, and Filipino identity in every design.
+                </h6>
             </div>
 
             <!-- Privacy and Terms Button -->
-            <div class="footer-links">
+            <div class="col-3 col-md-4 d-flex justify-content-center">
                 <a href="privacy-and-terms.html"
-                class="footer-button header-font">
-                Privacy and Terms
+                   class="header-font btn btn-solid button-font2 dark-color">
+                    Privacy and Terms
                 </a>
             </div>
 
-            </div>
         </div>
+    </div>
+</footer>
 
-    </footer>
-
+  <!-- BOOTSTRAP JAVASCRIPT -->
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 </body>
 </html>
