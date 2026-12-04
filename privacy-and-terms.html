@@ -13,10 +13,10 @@
 
 </head>
 
-<body class="body-offwhite">
+<body class="light-bgcolor">
 
-<!-- Navigation -->
-  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom">
+   <!-- Navigation -->
+  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom fixed-top">
 
     <div class="container body-font">
 
@@ -24,7 +24,7 @@
             <img src="./logo-img/Primary.png" alt="KalapaTEE" class="navbar-logo">
         </a>
 
-        <button class="btn-icon navbar-toggler" type="button"
+        <button class="btn-icon navbar-toggler dark-color" type="button"
             data-bs-toggle="drawer" data-bs-target="#mainNav"
             aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
 
@@ -47,22 +47,30 @@
           <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites</a></li>
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="privacy-and-terms.html">Privacy and Terms</a></li>
-          <li class="nav-item"><a class="nav-link" href="settings.html">Settings</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
+          <li class="nav-item">
+            <a class="nav-link" href="settings.html"> 
+                      <img src="./icon-img/settings-dark.png" 
+                        alt="Settings"
+                        width="50px"
+                        height="50px">
+            </a></li>
         </ul>
       </div>
     </dialog>
   </div>
   </nav>
 
-  <h1 class="header-font text-center text-5xl my-5">Privacy and Terms</h1>
-  <p class="body-font text-center text-sm mx-12">Welcome to KalapaTEE, a Filipino-inspired clothing brand built around the playful concept of the kalapati and the warmth of home. From the Sky, to Your Bahay reflects our commitment to presenting creative shirt designs through a simple, accessible, and welcoming online experience. By accessing or using our website, you agree to these Terms and Conditions. Please read them carefully before browsing our products or submitting an order inquiry.</p>
+  <h1 class="header-font text-center text-5xl my-6">Privacy and Terms</h1>
+  <p class="body-font text-center text-sm mx-12 mb-12 px-12">Welcome to KalapaTEE, a Filipino-inspired clothing brand built around the playful concept of the kalapati and the warmth of home. From the Sky, to Your Bahay reflects our commitment to presenting creative shirt designs through a simple, accessible, and welcoming online experience. By accessing or using our website, you agree to these Terms and Conditions. Please read them carefully before browsing our products or submitting an order inquiry.</p>
   
-  <h3 class="header-font mx-8">Purpose of the Website</h3>
-  <p class="body-font text-sm mx-12 mb-12">The KalapaTEE website serves as an online shirt catalog and product inquiry platform. Visitors may explore shirt designs, review product descriptions and prices, check sizing information, read customer feedback where available, and find ways to contact our team.
-    The website does not initially provide automated checkout, integrated payment processing, or customer account management. Order confirmation, payment arrangements, and delivery details are handled manually through our designated communication channels. Submitting an inquiry does not automatically constitute a confirmed order or guarantee product availability.
-  </p>
+  <div class="px-12">
+    <h3 class="header-font mx-8">Purpose of the Website</h3>
+      <p class="body-font text-sm mx-12 mb-12">The KalapaTEE website serves as an online shirt catalog and product inquiry platform. Visitors may explore shirt designs, review product descriptions and prices, check sizing information, read customer feedback where available, and find ways to contact our team.
+        The website does not initially provide automated checkout, integrated payment processing, or customer account management. Order confirmation, payment arrangements, and delivery details are handled manually through our designated communication channels. Submitting an inquiry does not automatically constitute a confirmed order or guarantee product availability.
+      </p>
+  </div>
+
 
  <h3 class="header-font mx-8">Product Information and Availability</h3>
   <p class="body-font text-sm mx-12 mb-12">We aim to provide accurate and updated information about our shirt designs, prices, sizes, colors, and availability. However, product photographs and digital mockups may differ slightly from actual products due to lighting, display settings, printing, or production variations. Product listings are subject to availability and may be updated, discontinued, or modified as our collection develops. We will communicate relevant product details and availability when responding to an inquiry. If an important product detail changes before an order is confirmed, we will inform the customer so they can decide whether to proceed.</p>
@@ -152,36 +160,43 @@ Updated versions will be published on this page with a revised effective date or
   <p class="body-font text-sm mx-12 mb-12">These Terms and Conditions and the privacy practices described in this document are subject to the applicable laws of the Republic of the Philippines, including Republic Act No. 10173, or the Data Privacy Act of 2012; Republic Act No. 7394, or the Consumer Act of the Philippines; and Republic Act No. 11967, or the Internet Transactions Act of 2023, where applicable. <br> Any concerns or disputes should first be raised with KalapaTEE through our official contact channels so that the parties may seek an appropriate resolution, without limiting any rights, remedies, or complaint procedures available under applicable law.</p>
 
 <!-- Footer -->
-    <footer class="site-footer">
-
-        <div class="container">
-            <div class="footer-content">
+<footer class="dark-bgcolor px-4 py-8">
+    <div class="container-fluid">
+        <div class="row align-items-center justify-content-center text-center"> 
 
             <!-- Logo and Copyright -->
-            <div class="footer-brand">
-
+            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
                 <img src="./logo-img/Primary (White).png"
-                    alt="KalapaTEE Logo"
-                    class="footer-logo">
-
-                <p class="footer-copyright  text-s footer-font">
-                All Rights Reserved
+                     alt="KalapaTEE Logo"
+                     width="170"
+                     height="auto">
+                <p class="text-xs body-font light-color mb-0 mt-2">
+                    All Rights Reserved
                 </p>
+            </div>
 
+            <!-- Catchphrase -->
+            <div class="col-6 col-md-4 mb-4 mb-md-0">
+                <h5 class="header-font primary-color text-xl">
+                    "From the Sky, to Your Bahay."
+                </h5>
+                <h6 class="body-font light-color text-xs mb-0">
+                    Comfort, creativity, and Filipino identity in every design.
+                </h6>
             </div>
 
             <!-- Privacy and Terms Button -->
-            <div class="footer-links">
+            <div class="col-3 col-md-4 d-flex justify-content-center">
                 <a href="privacy-and-terms.html"
-                class="footer-button header-font">
-                Privacy and Terms
+                   class="header-font btn btn-solid button-font2 dark-color">
+                    Privacy and Terms
                 </a>
             </div>
 
-            </div>
         </div>
+    </div>
+</footer>
 
-    </footer>
 
 
   
