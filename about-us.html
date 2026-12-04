@@ -1,23 +1,22 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | KalapaTEE</title>
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalapaTEE</title>
 
-     <!-- Bootstrap -->
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-     
-     <!-- CSS -->
-  <link rel="stylesheet" href="./css/styles.css">
 
-  </head>
-<body class="body-offwhite">
+</head>
 
-  <!-- Navigation -->
-  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom">
+<body class="light-bgcolor">
+
+   <!-- Navigation -->
+  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom fixed-top">
 
     <div class="container body-font">
 
@@ -25,7 +24,7 @@
             <img src="./logo-img/Primary.png" alt="KalapaTEE" class="navbar-logo">
         </a>
 
-        <button class="btn-icon navbar-toggler" type="button"
+        <button class="btn-icon navbar-toggler dark-color" type="button"
             data-bs-toggle="drawer" data-bs-target="#mainNav"
             aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
 
@@ -44,159 +43,127 @@
 
       <div class="drawer-body">
         <ul class="nav navbar-nav md:ms-auto">
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about-us.html">About Us</a></li>
           <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
           <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites</a></li>
-          <li class="nav-item"><a class="nav-link" href="privacy-and-terms.html">Privacy and Terms</a></li>
-          <li class="nav-item"><a class="nav-link" href="settings.html">Settings</a></li>
           <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
+          <li class="nav-item">
+            <a class="nav-link" href="settings.html"> 
+                      <img src="./icon-img/settings-dark.png" 
+                        alt="Settings"
+                        width="50px"
+                        height="50px">
+            </a></li>
         </ul>
       </div>
     </dialog>
   </div>
   </nav>
 
-    <!-- KALAPATEE BRAND STORY -->
-    <section class="k-brand-story my-6 mx-6"> 
-        
-        <!-- Image -->
-        <div class="kb-image">
-            <img src="./images/Factory.png"  alt="KalapaTEE holding the clothes of the shop.">
-        </div> 
- 
-        <div class="kb-text">  
-            <h1 class="header-font">BRAND<br>STORY</h1>
-            <p class="body-font"> 
-                KalapaTEE was created from the playful concept of
-                a kalapat (pigeon) and the warmth and familiarity
-                of a Filipino home. Inspired by everyday Filipino
-                experiences, culture, and traditions, the brand  
-                uses creative shirt designs to express identity,
-                freedom, hope, and social awareness. 
-            </p> 
-        </div>
- 
-        <div class="kb-image"> 
-            <img src="./images/ManWearingShirt.png" alt="KalapaTEE shirt design">
-        </div>
- 
-    </section> 
+<!-- About Us -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="about-layout section-wrapper">
 
-    <!-- KALAPATEE STORY SECTION -->
-    <section class="ks-details">
-
-        <div class="ks-description body-font"> 
-            <p>
-                Combining the familiar image of a kalapat with the
-                comforting idea of tilaga, KalapaTEE aims to create
-                clothing that connects Filipino culture with
-                meaningful messages and relatable experiences.
-                Through unique, comfortable, and accessible
-                designs, the brand brings creativity and cultural
-                expression closer to its customers.
-            </p>
-
-            <p>
-                Our tagline "From the Sky, to Your Bahay,"
-                KalapaTEE represents the idea of bringing
-                something meaningful and memorable from the skies
-                into every Filipino home.
-            </p>
-        </div>
-
-        <div class="ks-gallery">
-            <img src="./images/bayanihan.png" alt="Filipino food">
-        </div>
-
-    </section>
-
-    <!-- MISSION AND VISION -->
-    <section class="mission-vision">
-
-        <div class="box">
-            <h2 class="header-font">MISSION</h2>
-            <p class="body-font">
-                KalapaTEE's mission is to create unique, comfortable, and accessible shirts inspired by
-                Filipino culture, everyday experiences, and social realities. We aim to provide creative
-                designs that allow people to express themselves, celebrate their identity, and share meaningful
-                messages while maintaining a friendly, inclusive, and customer-centered shopping
-                experience.
-            </p>
-        </div>
-
-        <div class="box">
-            <h2 class="header-font">VISION</h2>
-            <p class="body-font">
-                KalapaTEE envisions becoming a recognizable Filipino-inspired clothing brand that connects
-                creativity, cultural identity, and social awareness through meaningful apparel. We aspire
-                to expand our collections, reach more customers, and build a community that values
-                self-expression, freedom, hope, and the everyday experiences of the Filipino people.
-            </p>
-        </div>
-
-    </section>
-
-    <!-- ABOUT THE TEAM -->
-    <section class="about-section">
-
-        <h2 class="about-title header-font">ABOUT THE TEAM</h2>
-
-        <div class="about-container">
-  
-            <div class="about-image">
-                <img src="./images/team_nilaga.png" alt="KalapaTEE team illustration">
+            <!-- First Image -->
+            <div class="about-image1">
+                <img src="./images/Factory.png"
+                    alt="Sewing clothes with care."
+                    class="img-fluid rounded">
             </div>
 
-            <div class="about-description body-font">
-                <p>
-                    KalapaTEE is a project developed by TEAM NILAGA, a group of students who share an
-                    interest in creativity, Filipino culture, and meaningful visual expression. Through
-                    this project, the team combines ideas in branding, design, and web development to
-                    create an accessible online platform for showcasing Filipino-inspired shirt designs.
+            <!-- Heading -->
+            <h2 class="about-heading text-5xl fw-bold header-font">
+                Brand Story
+            </h2>
 
-                    By incorporating creativity, culture, and everyday experiences, the team aims to
-                    present a brand that is playful, relatable, and connected to the experiences of ordinary
-                    Filipinos. By working together in planning, designing, developing, and evaluating the website, the team hopes to establish
-                    KalapaTEE as a creative expression of Filipino identity and everyday life.
+            <!-- Second Image -->
+            <div class="about-image2">
+                <img src="./images/ManWearingShirt.png"
+                    alt="Man wearing a KalapaTEE shirt."
+                    class="img-fluid rounded">
+            </div>
+
+            <!-- Description -->
+            <p class="about-description text-m fg-2 body-font">
+                KalapaTEE was created from the playful concept of a kalapati (pigeon) 
+                and the warmth and familiarity of a Filipino home. Inspired by everyday 
+                Filipino experiences, culture, and the realities faced by ordinary Filipinos, 
+                the brand uses creative shirt designs to express identity, freedom, hope, 
+                and social awareness.
+            </p>
+
+            </div>
+        </div>
+    </section>
+ 
+<!-- Brand Story Continuation -->
+    <section id="about" class="py-5">
+        <div class="container">
+
+            <!-- Image -->
+            <div>
+                <img src="./images/bayanihan.png"
+                alt="On the left is an image of nilaga, which represents our team's name. 
+                On the right is an image that illustrates bayanihan, where people come together to help one another. 
+                This image represents our brand's culture and serves as our main inspiration for the shop's color palette."
+                class="img-fluid rounded">
+            </div>
+
+            <!-- Description -->
+            <div>
+                <p class="body-font">
+                    Combining the familiar image of a kalapati with the comforting idea of nilaga, 
+                    KalapaTEE aims to create clothing that connects Filipino culture with meaningful messages 
+                    and relatable experiences. Through unique, comfortable, and accessible designs, 
+                    the brand brings creativity and cultural expression closer to its customers. 
+                    Our tagline “From the Sky, to Your Bahay,” KalapaTEE represents the idea of bringing something creative 
+                    and meaningful from the skies into every Filipino home.
                 </p>
             </div>
 
         </div>
-
     </section>
- 
- <!-- Footer -->
-    <footer class="site-footer">
 
-        <div class="container">
-            <div class="footer-content">
+
+<!-- Footer -->
+<footer class="dark-bgcolor px-4 py-8">
+    <div class="container-fluid">
+        <div class="row align-items-center justify-content-center text-center"> 
 
             <!-- Logo and Copyright -->
-            <div class="footer-brand">
-
+            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
                 <img src="./logo-img/Primary (White).png"
-                    alt="KalapaTEE Logo"
-                    class="footer-logo">
-
-                <p class="footer-copyright  text-s footer-font">
-                All Rights Reserved
+                     alt="KalapaTEE Logo"
+                     width="170"
+                     height="auto">
+                <p class="text-xs body-font light-color mb-0 mt-2">
+                    All Rights Reserved
                 </p>
+            </div>
 
+            <!-- Catchphrase -->
+            <div class="col-6 col-md-4 mb-4 mb-md-0">
+                <h5 class="header-font primary-color text-xl">
+                    "From the Sky, to Your Bahay."
+                </h5>
+                <h6 class="body-font light-color text-xs mb-0">
+                    Comfort, creativity, and Filipino identity in every design.
+                </h6>
             </div>
 
             <!-- Privacy and Terms Button -->
-            <div class="footer-links">
+            <div class="col-3 col-md-4 d-flex justify-content-center">
                 <a href="privacy-and-terms.html"
-                class="footer-button header-font">
-                Privacy and Terms
+                   class="header-font btn btn-solid button-font2 dark-color">
+                    Privacy and Terms
                 </a>
             </div>
 
-            </div>
         </div>
-
-    </footer>
+    </div>
+</footer>
 
 </body>
 </html>
