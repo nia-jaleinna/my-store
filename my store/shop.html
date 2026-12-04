@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalapaTEE</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+</head>
+
+<body class="light-bgcolor">
+
+   <!-- Navigation -->
+  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom fixed-top">
+
+    <div class="container body-font">
+
+        <a class="bg navbar-brand" href="index.html">
+            <img src="./logo-img/Primary.png" alt="KalapaTEE" class="navbar-logo">
+        </a>
+
+        <button class="btn-icon navbar-toggler dark-color" type="button"
+            data-bs-toggle="drawer" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" tabindex="-1" id="mainNav" aria-labelledby="mainNavLabel">
+
+      <div class="drawer-header">
+
+        <h5 class="drawer-title" id="mainNavLabel">Menu</h5>
+
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+
+      </div>
+
+      <div class="drawer-body">
+        <ul class="nav navbar-nav md:ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
+          <li class="nav-item">
+            <a class="nav-link" href="settings.html"> 
+                      <img src="./icon-img/settings-dark.png" 
+                        alt="Settings"
+                        width="50px"
+                        height="50px">
+            </a></li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+  </nav>
+
+<!-- Shopping Catalog Section -->
+        <section id="catalog" class="py-5">
+
+        <div class="container">
+            <div class="catalog-layout section-wrapper">
+
+            <!-- Heading -->
+            <h2 class="catalog-heading text-5xl fw-bold header-font">
+                Shop Catalog
+            </h2>
+
+            <!-- Shop Description -->
+            <p class="catalog-description text-m fg-2 body-font">
+               Explore KalapaTee’s shirt designs, find your comfort selections.
+            </p>
+
+            <!-- Product 1: Do Good Work Tee -->
+            <div class="product-card product-1">
+                <img src="./images/DoGoodWorkTee.png"
+                    alt="Man wearing Do Good Work Tee for 499 pesos."
+                    class="img-fluid rounded">
+
+                <div class="product-info">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4 class="fw-bold mb-2 header-font">Do Good Work Tee</h4>
+                    <span class="fw-bold header-font">₱499</span>
+                </div>
+                <p class="mb-0 body-font">
+                    A simple statement for people who believe good work speaks for itself.
+                </p>
+
+                <div>
+                    <a href="do-good-work.html" class="product-button mt-4 header-font btn-solid btn-lg">
+                        ORDER
+                    </a>
+                </div>
+
+                </div>
+            </div>
+
+            <!-- Product 2: Don't Be Late Tee -->
+            <div class="product-card product-2">
+                <img src="./images/DontBeLateTee.png"
+                    alt="Woman wearing Don't Be Late Tee for 499 pesos."
+                    class="img-fluid rounded">
+
+                <div class="product-info">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4 class="fw-bold mb-1 header-font">Don't Be Late Tee</h4>
+                    <span class="fw-bold header-font">₱499</span>
+                </div>
+                <p class="mb-0 body-font">
+                    A comfortable design that feels like home.
+                </p>
+
+                    <div>
+                    <a href="dont-be-late.html" class="product-button mt-4 header-font btn-solid btn-lg">
+                        ORDER
+                    </a>
+
+                </div>
+
+                </div>
+            </div>
+
+            <!-- Product 3: Everyday Comfort Tee -->
+            <div class="product-card product-3">
+                <img src="./images/EverydayComfortTee.png"
+                    alt="Man wearing Everyday Commfort Tee for 499 pesos."
+                    class="img-fluid rounded">
+
+                <div class="product-info">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h4 class="fw-bold mb-1 header-font">Everyday Comfort Tee</h4>
+                    <span class="fw-bold header-font">₱499</span>
+                </div>
+                <p class="mb-0 body-font">
+                    A plain, comfortable tee designed for everyday wear.
+                </p>
+
+                <div>
+                    <a href="everyday-comfort.html" class="product-button mt-4 header-font btn-solid btn-lg">
+                        ORDER
+                    </a>
+                </div>
+
+                </div>
+            </div>
+
+            </div>
+        </div>
+
+    </section>
+
+<!-- Footer -->
+<footer class="dark-bgcolor px-4 py-8">
+    <div class="container-fluid">
+        <div class="row align-items-center justify-content-center text-center"> 
+
+            <!-- Logo and Copyright -->
+            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
+                <img src="./logo-img/Primary (White).png"
+                     alt="KalapaTEE Logo"
+                     width="170"
+                     height="auto">
+                <p class="text-xs body-font light-color mb-0 mt-2">
+                    All Rights Reserved
+                </p>
+            </div>
+
+            <!-- Catchphrase -->
+            <div class="col-6 col-md-4 mb-4 mb-md-0">
+                <h5 class="header-font primary-color text-xl">
+                    "From the Sky, to Your Bahay."
+                </h5>
+                <h6 class="body-font light-color text-xs mb-0">
+                    Comfort, creativity, and Filipino identity in every design.
+                </h6>
+            </div>
+
+            <!-- Privacy and Terms Button -->
+            <div class="col-3 col-md-4 d-flex justify-content-center">
+                <a href="privacy-and-terms.html"
+                   class="header-font btn btn-solid button-font2 dark-color">
+                    Privacy and Terms
+                </a>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalapaTEE</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+</head>
+
+<body class="light-bgcolor">
+
+   <!-- Navigation -->
+  <nav class="navbar md:navbar-expand nav-bgcolor border-bottom fixed-top">
+
+    <div class="container body-font">
+
+        <a class="bg navbar-brand" href="index.html">
+            <img src="./logo-img/Primary.png" alt="KalapaTEE" class="navbar-logo">
+        </a>
+
+        <button class="btn-icon navbar-toggler dark-color" type="button"
+            data-bs-toggle="drawer" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" tabindex="-1" id="mainNav" aria-labelledby="mainNavLabel">
+
+      <div class="drawer-header">
+
+        <h5 class="drawer-title" id="mainNavLabel">Menu</h5>
+
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+
+      </div>
+
+      <div class="drawer-body">
+        <ul class="nav navbar-nav md:ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-us.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="favorites.html">Favorites</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact-us.html">Contact Us</a>
+          <li class="nav-item">
+            <a class="nav-link" href="settings.html"> 
+                      <img src="./icon-img/settings-dark.png" 
+                        alt="Settings"
+                        width="50px"
+                        height="50px">
+            </a></li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+  </nav>
+
+  <main class="container mx-12 my-8">
+
+    <div class="row cols-row-2 mx-12">
+
+      <!-- Brief Information -->
+      <div class="col">
+        <h5 class="header-font text-lg secondary-color my-6">
+          WE'D LOVE TO HEAR FROM YOU!
+        </h5>
+
+        <h1 class="header-font text-5xl my-6 dark-color">
+          Let's Stay <br> Connected.
+        </h1>
+
+        <h5 class="body-font dark-color mt-4 mb-12">
+          Have a question about an order, our products, or simply want to say hello? We'd be happy to hear from you!
+        </h5>
+
+        <h4 class="body-font dark-color mb-6">
+          Other ways to reach us:
+        </h4>
+
+        <!-- Email -->
+        <div class="row row-cols-2 g-0">
+
+          <!-- Icon -->
+          <div class="col-1 pe-11">
+            <img src="./icon-img/email-dark.png" width="35px" height="35px">
+          </div>
+
+          <!-- Name -->
+          <div class="col cols-row-2 ms-2">
+
+            <div class="row">
+              <p class="body-font">
+                <strong>
+                Email us at:
+                </strong>
+              </p>
+            </div>
+
+            <!-- Important Info -->
+            <div class="row g-0">
+              <p class="body-font text-sm">
+                orders@examplewebsite142.com
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- General Inquiry -->
+        <div class="row row-cols-2 g-0 ">
+
+          <!-- Icon -->
+          <div class="col-1 pe-11">
+            <img src="./icon-img/email-dark.png" width="35px" height="35px">
+          </div>
+
+          <!-- Name -->
+          <div class="col cols-row-2 ms-2">
+
+            <div class="row">
+              <p class="body-font">
+                <strong>
+                General Inquiries:
+                </strong>
+              </p>
+            </div>
+
+            <!-- Important Info -->
+            <div class="row">
+              <p class="body-font text-sm">
+                hello@examplewebsite142.com
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Contact Number -->
+        <div class="row row-cols-2 g-0">
+
+          <!-- Icon -->
+          <div class="col-1 pe-11">
+            <img src="./icon-img/call-dark.png" width="35px" height="35px">
+          </div>
+
+          <!-- Name -->
+          <div class="col cols-row-2 ms-2">
+
+            <div class="row">
+              <p class="body-font">
+                <strong>
+                Contact number:
+                </strong>
+              </p>
+            </div>
+
+            <!-- Important Info -->
+            <div class="row">
+              <p class="body-font text-sm">
+                213-17125
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Thanks for Visiting KALAPATEE! -->
+        <div class="container accent-bgcolor left-border mb-12 mt-4">
+          <div class="px-8 py-8">
+            <h3 class="header-font mb-6"> Thank you for visiting KalapaTEE!</h3>
+            <p class="body-font text-sm">Your support helps us share Filipino creativity, culture, and identity through every shirt we create.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Field Form -->
+      <div class="col ps-6">
+        <div class="row-cols-2">
+
+          <!-- Hidden Space -->
+          <div class="container row-4 py-12">
+
+          </div>
+
+          <!-- Right Side -->
+          <section class="col-auto ms-12 py-12 section-wrapper justify-content-center">
+
+                <div class="container">
+                    <h2 class="header-font mb-4">
+                        Send us a message!
+                    </h2>
+
+                    <p class="body-font text-sm">
+                        Fill out the form below and let us know how we can help.
+                    </p>
+
+                </div>
+
+                <hr class="dark-color mb-8">
+
+                <!-- Contact Form -->
+                <form id="contactForm">
+
+                  <!-- Name -->
+                    <div class="mb-3">
+
+                      <div class="form-field mb-8 dark-color">
+                          <label for="fieldTextDesc" class="form-label header-font text-lg">Full Name:</label>
+                          <input type="text" class="form-control light-bgcolor dark-color body-font" id="fieldTextDesc" placeholder="Type your full name here..." required>
+                      </div>
+
+                    <!-- Email -->
+                    <div class="form-field mb-8">
+                    
+                        <div class="form-field flex-1">
+                            <label for="fieldValidateEmail" class="form-label header-font text-lg">Email address</label>
+                            <input type="email" class="form-control light-bgcolor dark-color body-font" id="fieldValidateEmail" placeholder="name@example.com" required>
+                            <div class="invalid-feedback body-font warning-color">Please enter a valid email address.</div>
+                            <div class="valid-feedback body-font">Looks good!</div>
+                        </div>
+                
+                </div>
+
+                <!-- Topic -->
+                <div class="form-field mb-8">
+
+                  <label class="header-font text-lg">Topic:</label>
+
+                  <button class="form-control combobox-toggle choose-topic" type="button"
+                      data-bs-toggle="combobox"
+                      data-bs-name="option"
+                      data-bs-placeholder="Choose a topic here...">
+                      <span class="combobox-value plainbody-font">Choose a topic here...</span>
+                      <img src="./icon-img/arrowdown-dark.png"
+                      width="25px"
+                      height="25px">
+                  </button>
+
+                  <div class="menu plainbody-font dark-bgcolor">
+                      <button class="menu-item" type="button" data-bs-value="1">Order Inquiry</button>
+                      <button class="menu-item" type="button" data-bs-value="2">Product Information</button>
+                      <button class="menu-item" type="button" data-bs-value="3">Customer Concern</button>
+                      <button class="menu-item" type="button" data-bs-value="4">Feedback</button>
+                      <button class="menu-item" type="button" data-bs-value="5">Other</button>
+                  </div>
+
+                </div>
+
+                <!-- Your Message -->
+                <div class="form-field mb-8">
+                   <label for="fieldTextarea" class="form-label header-font text-lg">Your message:</label>
+                    <textarea class="form-control light-bgcolor dark-color body-font" id="fieldTextarea" rows="3" placeholder="Write your message here..."></textarea>
+                       <div class="form-text body-font text-sm mx-4 mt-2">
+                                *Please do not include passwords or payment details.
+                        </div>
+                </div>
+
+                    <button type="submit" class="submit-btn btn-solid button-font dark-color">
+                        Send Message →
+                    </button>
+
+
+                    <!-- RESPONSE MESSAGE -->
+                    <p id="formStatus"
+                       class="form-status"
+                       role="status"
+                       aria-live="polite">
+                    </p>
+
+                </form>
+        
+          </section>
+        </div>
+      </div>
+
+
+    </div>
+  </main>
+
+<!-- Footer -->
+<footer class="dark-bgcolor px-4 py-8">
+    <div class="container-fluid">
+        <div class="row align-items-center justify-content-center text-center"> 
+
+            <!-- Logo and Copyright -->
+            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
+                <img src="./logo-img/Primary (White).png"
+                     alt="KalapaTEE Logo"
+                     width="170"
+                     height="auto">
+                <p class="text-xs body-font light-color mb-0 mt-2">
+                    All Rights Reserved
+                </p>
+            </div>
+
+            <!-- Catchphrase -->
+            <div class="col-6 col-md-4 mb-4 mb-md-0">
+                <h5 class="header-font primary-color text-xl">
+                    "From the Sky, to Your Bahay."
+                </h5>
+                <h6 class="body-font light-color text-xs mb-0">
+                    Comfort, creativity, and Filipino identity in every design.
+                </h6>
+            </div>
+
+            <!-- Privacy and Terms Button -->
+            <div class="col-3 col-md-4 d-flex justify-content-center">
+                <a href="privacy-and-terms.html"
+                   class="header-font btn btn-solid button-font2 dark-color">
+                    Privacy and Terms
+                </a>
+            </div>
+
+        </div>
+    </div>
+</footer>
+    
+  <!-- BOOTSTRAP JAVASCRIPT -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>
