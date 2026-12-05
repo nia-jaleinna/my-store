@@ -33,13 +33,15 @@
 
         <dialog class="drawer drawer-end" tabindex="-1" id="mainNav" aria-labelledby="mainNavLabel">
 
-      <div class="drawer-header">
+        <div class="drawer-header d-flex align-items-center justify-content-between">
+            <h5 class="drawer-title" id="mainNavLabel">
+                <img src="./logo-img/Primary.png" alt="KalapaTEE" class="drawer-logo">
+            </h5>
 
-        <h5 class="drawer-title" id="mainNavLabel">Menu</h5>
-
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-
-      </div>
+            <button type="button" class="drawer-close" data-bs-dismiss="drawer" aria-label="Close">
+                <img src="./icon-img/close-dark.png" alt="" class="drawer-close-icon ms-auto">
+            </button>
+        </div>
 
       <div class="drawer-body">
         <ul class="nav navbar-nav md:ms-auto">
@@ -50,21 +52,24 @@
           <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
           <li class="nav-item">
             <a class="nav-link active" aria-current="page" href="settings.html"> 
-                      <img src="./icon-img/settings-dark.png" 
+                    <img src="./icon-img/settings-dark.png" 
                         alt="Settings"
                         width="50px"
-                        height="50px">
-            </a></li>
+                        height="50px"
+                        class="settings-icon">
+                    <span class="settings-text">Settings</span>
+            </a>
+          </li>
         </ul>
       </div>
     </dialog>
   </div>
   </nav>
 
-<main class="dark-color">
+<main class="dark-color mx-4">
 
   <!-- Settings -->
-   <div class="mx-12 my-8">
+   <div class="mx-10 my-8">
     <h1 class="header-font">Settings</h1>
    </div>
 
@@ -164,40 +169,40 @@
 
 <!-- Footer -->
 <footer class="dark-bgcolor px-4 py-8">
-    <div class="container-fluid">
-        <div class="row align-items-center justify-content-center text-center"> 
+  <div class="container-fluid">
+    <div class="row align-items-center text-center">
 
-            <!-- Logo and Copyright -->
-            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
-                <img src="./logo-img/Primary (White).png"
-                     alt="KalapaTEE Logo"
-                     width="170"
-                     height="auto">
-                <p class="text-xs body-font light-color mb-0 mt-2">
-                    All Rights Reserved
-                </p>
-            </div>
+      <!-- Catchphrase -->
+      <div class="col-12 md:col-4 order-1 md:order-2 mb-4 md:mb-0">
+        <h5 class="header-font primary-color text-xl">
+          "From the Sky, to Your Bahay."
+        </h5>
+        <h6 class="body-font light-color text-xs mb-0">
+          Comfort, creativity, and Filipino identity in every design.
+        </h6>
+      </div>
 
-            <!-- Catchphrase -->
-            <div class="col-6 col-md-4 mb-4 mb-md-0">
-                <h5 class="header-font primary-color text-xl">
-                    "From the Sky, to Your Bahay."
-                </h5>
-                <h6 class="body-font light-color text-xs mb-0">
-                    Comfort, creativity, and Filipino identity in every design.
-                </h6>
-            </div>
+      <!-- Logo and Copyright -->
+      <div class="col-6 md:col-4 order-2 md:order-1 d-flex flex-column align-items-center">
+        <img src="./logo-img/Primary (White).png"
+             alt="KalapaTEE Logo"
+             width="170"
+             class="img-fluid">
+        <p class="text-xs body-font light-color mb-0 mt-2">
+          All Rights Reserved
+        </p>
+      </div>
 
-            <!-- Privacy and Terms Button -->
-            <div class="col-3 col-md-4 d-flex justify-content-center">
-                <a href="privacy-and-terms.html"
-                   class="header-font btn btn-solid button-font2 dark-color">
-                    Privacy and Terms
-                </a>
-            </div>
+      <!-- Privacy and Terms -->
+      <div class="col-6 md:col-4 order-3 d-flex justify-content-center">
+        <a href="privacy-and-terms.html"
+           class="header-font btn btn-solid button-font2 dark-color">
+          Privacy and Terms
+        </a>
+      </div>
 
-        </div>
     </div>
+  </div>
 </footer>
 
  <!-- BOOTSTRAP JAVASCRIPT -->
