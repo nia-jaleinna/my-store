@@ -33,13 +33,15 @@
 
         <dialog class="drawer drawer-end" tabindex="-1" id="mainNav" aria-labelledby="mainNavLabel">
 
-      <div class="drawer-header">
+        <div class="drawer-header d-flex align-items-center justify-content-between">
+            <h5 class="drawer-title" id="mainNavLabel">
+                <img src="./logo-img/Primary.png" alt="KalapaTEE" class="drawer-logo">
+            </h5>
 
-        <h5 class="drawer-title" id="mainNavLabel">Menu</h5>
-
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-
-      </div>
+            <button type="button" class="drawer-close" data-bs-dismiss="drawer" aria-label="Close">
+                <img src="./icon-img/close-dark.png" alt="" class="drawer-close-icon ms-auto">
+            </button>
+        </div>
 
       <div class="drawer-body">
         <ul class="nav navbar-nav md:ms-auto">
@@ -50,17 +52,19 @@
           <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
           <li class="nav-item">
             <a class="nav-link" href="settings.html"> 
-                      <img src="./icon-img/settings-dark.png" 
+                    <img src="./icon-img/settings-dark.png" 
                         alt="Settings"
                         width="50px"
-                        height="50px">
-            </a></li>
+                        height="50px"
+                        class="settings-icon">
+                    <span class="settings-text">Settings</span>
+            </a>
+          </li>
         </ul>
       </div>
     </dialog>
   </div>
   </nav>
-
 
     <!-- Hero Section -->
     <header class=" py-3">
@@ -97,231 +101,279 @@
 
     </header>
 
-    <!-- About Us -->
-    <section id="about" class="py-5">
-        <div class="container">
-            <div class="about-layout section-wrapper">
+<!-- About Us -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="about-layout section-wrapper">
 
-            <!-- First Image -->
-            <div class="about-image1">
-                <img src="./images/Factory.png"
-                    alt="Sewing clothes with care."
-                    class="img-fluid rounded">
-            </div>
-
-            <!-- Heading -->
-            <h2 class="about-heading text-5xl fw-bold header-font">
-                About Us
-            </h2>
-
-            <!-- Second Image -->
-            <div class="about-image2">
-                <img src="./images/ManWearingShirt.png"
-                    alt="Man wearing a KalapaTEE shirt."
-                    class="img-fluid rounded">
-            </div>
-
-            <!-- Description -->
-            <p class="about-description text-m fg-2 body-font">
-                KalapaTEE was created from the playful concept of a kalapati (pigeon) 
-                and the warmth and familiarity of a Filipino home. Inspired by everyday 
-                Filipino experiences, culture, and the realities faced by ordinary Filipinos, 
-                the brand uses creative shirt designs to express identity, freedom, hope, 
-                and social awareness.
-            </p>
-
-            <!-- Button -->
-            <div class="about-button">
-                <a href="about-us.html" class="btn-solid btn-lg body-font button-font">
-                More About Us!
-                </a>
-            </div>
-
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Shopping Catalog Section -->
-        <section id="catalog" class="py-5">
-
-        <div class="container">
-            <div class="catalog-layout section-wrapper">
-
-            <!-- Heading -->
-            <h2 class="catalog-heading text-5xl fw-bold header-font">
-                Explore New Designs
-            </h2>
-
-            <!-- Shop Description -->
-            <p class="catalog-description text-m fg-2 body-font">
-                Fresh drops, best addition to your collection.
-            </p>
-
-            <!-- Product 1: Do Good Work Tee -->
-            <div class="product-card product-1">
-                <img src="./images/DoGoodWorkTee.png"
-                    alt="Man wearing Do Good Work Tee for 499 pesos."
-                    class="img-fluid rounded">
-
-                <div class="product-info">
-                <div class="d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-1 header-font">Do Good Work Tee</h5>
-                    <span class="fw-bold header-font">₱499</span>
-                </div>
-                <p class="mb-0 body-font">
-                    A simple and stylish design inspired by the kalapati.
-                </p>
-                </div>
-            </div>
-
-            <!-- Product 2: Don't Be Late Tee -->
-            <div class="product-card product-2">
-                <img src="./images/DontBeLateTee.png"
-                    alt="Woman wearing Don't Be Late Tee for 499 pesos."
-                    class="img-fluid rounded">
-
-                <div class="product-info">
-                <div class="d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-1 header-font">Don't Be Late Tee</h5>
-                    <span class="fw-bold header-font">₱499</span>
-                </div>
-                <p class="mb-0 body-font">
-                    A comfortable design that feels like home.
-                </p>
-                </div>
-            </div>
-
-            <!-- Product 3: Everyday Comfort Tee -->
-            <div class="product-card product-3">
-                <img src="./images/EverydayComfortTee.png"
-                    alt="Man wearing Everyday Commfort Tee for 499 pesos."
-                    class="img-fluid rounded">
-
-                <div class="product-info">
-                <div class="d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-1 header-font">Everyday Comfort Tee</h5>
-                    <span class="fw-bold header-font">₱499</span>
-                </div>
-                <p class="mb-0 body-font">
-                    Express your creativity with our unique shirt design.
-                </p>
-                </div>
-            </div>
-
-            <!-- Shopping Button -->
-            <div class="catalog-button">
-                <a href="shop.html"
-                class="btn-solid btn-lg body-font button-font">
-                Shop Now!
-                </a>
-            </div>
-
-            </div>
+      <!-- carousel -->
+      <div id="aboutCarousel" class="carousel slide about-carousel" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="0"
+                  class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="1"
+                  aria-label="Slide 2"></button>
         </div>
 
-    </section>
-
-    <!-- Favorites Section -->
-        <section id="catalog" class="py-5">
-
-        <div class="container">
-            <div class="catalog-layout section-wrapper">
-
-            <!-- Heading -->
-            <h2 class="catalog-heading text-5xl fw-bold header-font">
-               Favorites
-            </h2>
-
-            <!-- Shop Description -->
-            <p class="catalog-description text-m fg-2 body-font">
-               Featuring KalapaTee’s comfy shirts that is best paired in different outfits.
-            </p>
-
-            <!-- Product 1: Don't Be Late Tee  -->
-            <div class="product-card product-1">
-                <img src="./images/DontBeLateTee.png"
-                    alt="Woman wearing Don't Be Late Tee for 499 pesos."
-                    class="img-fluid rounded">
-
-                <div class="product-info">
-                <div class="d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-1 header-font">Don't Be Late Tee</h5>
-                    <span class="fw-bold header-font">₱499</span>
-                </div>
-                <p class="mb-0 body-font">
-                    A simple statement for people who believe good work speaks for itself.
-                </p>
-                </div>
-            </div>
-
-            <!-- Product 2: Everyday Comfort Tee -->
-            <div class="product-card product-2">
-                <img src="./images/EverydayComfortTee.png"
-                    alt="Woman wearing Don't Be Late Tee for 499 pesos."
-                    class="img-fluid rounded">
-
-                <div class="product-info">
-                <div class="d-flex justify-content-between align-items-center">
-                    <h5 class="fw-bold mb-1 header-font">Everyday Comfort Tee</h5>
-                    <span class="fw-bold header-font">₱499</span>
-                </div>
-                <p class="mb-0 body-font">
-                    A plain, comfortable tee designed for everyday wear.
-                </p>
-                </div>
-            </div>
-
-            <!-- Going Back to Favorites Button -->
-            <div class="catalog-button">
-                <a href="favorites.html"
-                class="btn-solid btn-lg body-font button-font">
-                Go to Favorites!
-                </a>
-            </div>
-
-            </div>
+        <div class="carousel-inner rounded">
+          <div class="carousel-item active">
+            <img src="./images/Factory.png"
+                 alt="Sewing clothes with care."
+                 class="d-block w-100">
+          </div>
+          <div class="carousel-item">
+            <img src="./images/ManWearingShirt.png"
+                 alt="Man wearing a KalapaTEE shirt."
+                 class="d-block w-100">
+          </div>
         </div>
 
-    </section>
+        <button class="carousel-control-next ms-auto my-4" type="button"
+                    data-bs-target="#aboutCarousel" data-bs-slide="next">
+            <img src="./icon-img/arrowright-dark.png" 
+            alt="" 
+            class="carousel-arrow-icon">
+            <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <!-- Image 1 -->
+      <div class="about-image1">
+        <img src="./images/Factory.png"
+             alt="Sewing clothes with care."
+             class="img-fluid rounded">
+      </div>
+
+      <!-- Content -->
+      <div class="about-content text-center">
+        <h2 class="about-heading text-5xl fw-bold header-font mb-4">
+          About Us
+        </h2>
+
+        <p class="about-description text-m fg-2 body-font mb-4">
+          KalapaTEE was created from the playful concept of a kalapati (pigeon)
+          and the warmth and familiarity of a Filipino home. Inspired by everyday
+          Filipino experiences, culture, and the realities faced by ordinary Filipinos,
+          the brand uses creative shirt designs to express identity, freedom, hope,
+          and social awareness.
+        </p>
+
+        <a href="about-us.html" class="about-button btn-solid btn-lg body-font button-font mt-6">
+          More About Us!
+        </a>
+      </div>
+
+      <!-- Image 2 -->
+      <div class="about-image2">
+        <img src="./images/ManWearingShirt.png"
+             alt="Man wearing a KalapaTEE shirt."
+             class="img-fluid rounded">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Shopping Catalog Section -->
+<section id="catalog" class="py-5 mx-4">
+  <div class="container section-wrapper">
+
+    <!-- Heading -->
+    <div class="text-start mb-10">
+      <h2 class="catalog-heading text-5xl fw-bold header-font">
+        Explore New Designs
+      </h2>
+      <p class="catalog-description text-m fg-2 body-font">
+        Fresh drops, best addition to your collection.
+      </p>
+    </div>
+
+    <!-- Shirts -->
+    <div class="row px-3 ">
+
+      <!-- Do Good Work Tee -->
+      <div class="col-12 md:col-4 px-3 my-4">
+        <div class="box h-100 p-3">
+          <img src="./images/DoGoodWorkTee.png"
+               alt="Man wearing Do Good Work Tee for 499 pesos."
+               class="img-fluid rounded w-100">
+          <div class="product-info mt-3">
+
+            <hr class="dark-color my-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="text-lg mb-1 header-font">Do Good Work Tee</h5>
+              <span class="text-lg header-font">₱499</span>
+            </div>
+            <p class="text-sm body-font">
+              A simple statement for people who believe good work speaks for itself.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Don't Be Late Tee -->
+      <div class="col-12 md:col-4 px-3 my-4">
+        <div class="box h-100 p-3">
+          <img src="./images/DontBeLateTee.png"
+               alt="Woman wearing Don't Be Late Tee for 499 pesos."
+               class="img-fluid rounded w-100">
+          <div class="product-info mt-3">
+
+            <hr class="dark-color my-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="text-lg mb-1 header-font">Don't Be Late Tee</h5>
+              <span class="text-lg header-font">₱499</span>
+            </div>
+            <p class="text-sm body-font">
+              A comfortable design that feels like home.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Everyday Comfort Tee -->
+      <div class="col-12 md:col-4 px-3 my-4">
+        <div class="box h-100 p-3">
+          <img src="./images/EverydayComfortTee.png"
+               alt="Man wearing Everyday Comfort Tee for 499 pesos."
+               class="img-fluid rounded w-100">
+          <div class="product-info mt-3">
+
+            <hr class="dark-color my-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="text-lg mb-1 header-font">Everyday Comfort Tee</h5>
+              <span class="text-lg header-font">₱499</span>
+            </div>
+            <p class="text-sm body-font">
+              A plain, comfortable tee designed for everyday wear.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shopping Button -->
+    <div class="text-end mt-5">
+      <a href="shop.html" class="btn-solid btn-lg body-font button-font">
+        Shop Now!
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Favorites Section -->
+<section id="catalog" class="py-5 mx-4">
+  <div class="container section-wrapper">
+
+    <!-- Heading -->
+    <div class="text-start mb-10">
+      <h2 class="catalog-heading text-5xl fw-bold header-font">
+        Favorites
+      </h2>
+      <p class="catalog-description text-m fg-2 body-font">
+        Browse all the items you’ve liked!
+      </p>
+    </div>
+
+    <div class="row px-3">
+
+      <!-- Don't Be Late Tee -->
+      <div class="col-12 md:col-4 px-3 my-4">
+        <div class="box h-100 p-3">
+          <img src="./images/DontBeLateTee.png"
+               alt="Woman wearing Don't Be Late Tee for 499 pesos."
+               class="img-fluid rounded w-100">
+          <div class="product-info mt-3">
+
+            <hr class="dark-color my-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="text-lg mb-1 header-font">Don't Be Late Tee</h5>
+              <span class="text-lg header-font">₱499</span>
+            </div>
+            <p class="text-sm body-font">
+              A comfortable design that feels like home.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Everyday Comfort Tee -->
+      <div class="col-12 md:col-4 px-3 my-4">
+        <div class="box h-100 p-3">
+          <img src="./images/EverydayComfortTee.png"
+               alt="Man wearing Everyday Comfort Tee for 499 pesos."
+               class="img-fluid rounded w-100">
+          <div class="product-info mt-3">
+
+            <hr class="dark-color my-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="text-lg mb-1 header-font">Everyday Comfort Tee</h5>
+              <span class="text-lg header-font">₱499</span>
+            </div>
+            <p class="text-sm body-font">
+              A plain, comfortable tee designed for everyday wear.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Favorites Button -->
+    <div class="text-end mt-5">
+      <a href="favorites.html" class="btn-solid btn-lg body-font button-font">
+        Go to my Favorites!
+      </a>
+    </div>
+
+
+  </div>
+</section>
 
 
 <!-- Footer -->
 <footer class="dark-bgcolor px-4 py-8">
-    <div class="container-fluid">
-        <div class="row align-items-center justify-content-center text-center"> 
+  <div class="container-fluid">
+    <div class="row align-items-center text-center">
 
-            <!-- Logo and Copyright -->
-            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
-                <img src="./logo-img/Primary (White).png"
-                     alt="KalapaTEE Logo"
-                     width="170"
-                     height="auto">
-                <p class="text-xs body-font light-color mb-0 mt-2">
-                    All Rights Reserved
-                </p>
-            </div>
+      <!-- Catchphrase -->
+      <div class="col-12 md:col-4 order-1 md:order-2 mb-4 md:mb-0">
+        <h5 class="header-font primary-color text-xl">
+          "From the Sky, to Your Bahay."
+        </h5>
+        <h6 class="body-font light-color text-xs mb-0">
+          Comfort, creativity, and Filipino identity in every design.
+        </h6>
+      </div>
 
-            <!-- Catchphrase -->
-            <div class="col-6 col-md-4 mb-4 mb-md-0">
-                <h5 class="header-font primary-color text-xl">
-                    "From the Sky, to Your Bahay."
-                </h5>
-                <h6 class="body-font light-color text-xs mb-0">
-                    Comfort, creativity, and Filipino identity in every design.
-                </h6>
-            </div>
+      <!-- Logo and Copyright -->
+      <div class="col-6 md:col-4 order-2 md:order-1 d-flex flex-column align-items-center">
+        <img src="./logo-img/Primary (White).png"
+             alt="KalapaTEE Logo"
+             width="170"
+             class="img-fluid">
+        <p class="text-xs body-font light-color mb-0 mt-2">
+          All Rights Reserved
+        </p>
+      </div>
 
-            <!-- Privacy and Terms Button -->
-            <div class="col-3 col-md-4 d-flex justify-content-center">
-                <a href="privacy-and-terms.html"
-                   class="header-font btn btn-solid button-font2 dark-color">
-                    Privacy and Terms
-                </a>
-            </div>
+      <!-- Privacy and Terms -->
+      <div class="col-6 md:col-4 order-3 d-flex justify-content-center">
+        <a href="privacy-and-terms.html"
+           class="header-font btn btn-solid button-font2 dark-color">
+          Privacy and Terms
+        </a>
+      </div>
 
-        </div>
     </div>
+  </div>
 </footer>
 
   <!-- BOOTSTRAP JAVASCRIPT -->
