@@ -116,8 +116,53 @@
     background-color: #ECC471
 }
 
+@media (max-width: 767.98px) {
+  .drawer .navbar-nav {
+    --bs-nav-link-color: #F9F5F0;
+    --bs-nav-link-hover-color: #ffd166;
+    --bs-navbar-nav-link-color: #3A3126;
+  }
+
+  .drawer,
+  .drawer .drawer-header,
+  .drawer .drawer-body {
+    background-color: #CCAA7F;
+    border: 1px solid #3A3126;
+  }
+
+  .drawer .navbar-nav .nav-link {
+    color: #3A3126;
+  }
+
+  .drawer .navbar-nav .nav-link.active {
+    color: #3A3126;
+    text-decoration-line: underline;
+    text-decoration-color: #3A3126;
+  }
+
+  .drawer-logo {
+    height: 40px;     
+    width: auto;
+  }
+
+  .drawer-close {
+    background: none;
+    border: 0;
+    padding: 0.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .drawer-close-icon {
+    width: 40px;    
+    height: 40px;
+    display: block;
+  }
+
+}
+
 .navbar-logo {
-    width: 170px; /* Adjust icon size */
+    width: 170px; 
     height: auto;
     object-fit: contain;
 }
@@ -140,6 +185,20 @@ nav.navbar .nav-link {
 nav.navbar .nav-link:hover {
     font-weight: bold;
     text-decoration: underline;
+}
+
+.settings-text {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .settings-icon {
+    display: none;
+  }
+
+  .settings-text {
+    display: inline;
+  }
 }
 
 /*--------------------BODY MAIN DESIGNS--------------------- */
@@ -170,6 +229,15 @@ body {
   margin-bottom: 15px;
 }
 
+.missionvision-wrapper {
+  background-color: #ECC471;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #3A3126;
+  margin-bottom: 15px;
+}
+
+
 .vertical-line{
     border-left: 1px solid #3A3126; 
     height: 200px;
@@ -184,7 +252,6 @@ body {
 
 /*--------------------INDEX LAYOUT--------------------- */
 
-/* Desktop Layout */
 .hero-layout {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -212,7 +279,6 @@ body {
   grid-area: button;
 }
 
-/* Mobile Layout */
 @media (max-width: 767px) {
   .hero-layout {
     grid-template-columns: 1fr;
@@ -232,173 +298,96 @@ body {
 
 /*--------------------ABOUT US LAYOUT--------------------- */
 
-/* About Us - Desktop */
 .about-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-areas:
-    "image1 heading image2"
-    "image1 description image2"
-    "image1 button image2";
-  align-items: center;
-  gap: 1rem;
+  display: flex;
+  flex-direction: column;
 }
 
-.about-image1 {
-  grid-area: image1;
+.about-content {
+  display: contents;      
 }
 
-.about-heading {
-  grid-area: heading;
-}
+.about-heading     { order: 1; }
+.about-carousel    { order: 2; }
+.about-description { order: 3; }
+.about-button      { order: 4; align-self: center; }
 
+.about-image1,
 .about-image2 {
-  grid-area: image2;
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .about-content {
+    display: block;       
+  }
+
+  .about-carousel {
+    display: none;
+  }
+
+  .about-image1,
+  .about-image2 {
+    display: block;
+  }
+}
+
+.about-carousel img {
+  height: 550px;          
+  object-fit: cover;
 }
 
 .about-description {
-  grid-area: description;
+  text-align: justify;
+  hyphens: auto;          
 }
 
-.about-button {
-  grid-area: button;
+.about-carousel .carousel-control-next-icon {
+  background-color: rgba(58, 49, 38, 0.55);
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  background-size: 50% 50%;
 }
 
-.about-image1 img,
-.about-image2 img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-
-/*--------------------SHOPPING CATALOG--------------------- */
-
-.catalog-layout {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-areas:
-    "heading heading heading"
-    "description description description"
-    "product1 product2 product3"
-    ". . button";
-  gap: 1rem;
-  align-items: center;
-}
-
-/* Grid Areas */
-
-.catalog-heading {
-  grid-area: heading;
-}
-
-.catalog-description {
-  grid-area: description;
-}
-
-.product-1 {
-  grid-area: product1;
-}
-
-.product-2 {
-  grid-area: product2;
-}
-
-.product-3 {
-  grid-area: product3;
-}
-
-.catalog-button {
-  grid-area: button;
-  display: flex;
-  justify-content: flex-end;
-}
-
-
-/* PRODUCT CARD */
-.product-card {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  overflow: hidden;
-  border: 1px solid #3A3126;
-  border-radius: 12px;
-  background: #eee;
-}
-
-/* PRODUCT IMAGE */
-.product-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-}
-
-.product-button{
-  background-color: #A9C980;
-  outline: 1px solid #3A3126;
-  display: flex;
-  justify-content: center;
-}
-
-.product-button:hover{
+.about-carousel .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border: 0;
+  border-radius: 50%;
   background-color: #3A3126;
-  color:#ECC471;
+  opacity: 0.6;
 }
 
-/* PRODUCT INFORMATION */
-.product-info {
-  position: absolute;
-  bottom: 6px;
-  left: 6px;
-  right: 6px;
-
-  padding: 8px;
-  border-radius: 6px;
-
-  background-color: rgba(249, 245, 240, 0.8);
-  color: #3A3126;
-  border: 1px solid #3A3126
+.about-carousel .carousel-indicators .active {
+  background-color: #ECC471;  
+  opacity: 1;
 }
 
-/* PRODUCT NAME AND PRICE */
-.product-info h4 {
-  font-weight: bold;
-  margin: 0;
+.about-carousel .carousel-control-prev,
+.about-carousel .carousel-control-next {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  width: auto;           
+  padding: 0 0.75rem;
+  opacity: 1;
+  display: flex;
 }
 
-.product-info span {
-  white-space: nowrap;
-}
-
-/* PRODUCT DESCRIPTION */
-.product-info p {
-  font-size: 0.7rem;
-  margin-top: 8px;
-  line-height: 1.4;
-}
-
-
-/* MOBILE RESPONSIVENESS */
-@media (max-width: 767px) {
-
-  .product-card {
-    height: 280px;
-  }
-
-  .product-info {
-    padding: 10px;
-  }
-
-  .product-info h5 {
-    font-size: 0.9rem;
-  }
-
-  .product-info p {
-    font-size: 0.8rem;
-  }
-
+.about-carousel .carousel-arrow-icon {
+  width: 30px;
+  height: 30px;
+  max-width: none;
+  object-fit: contain;
+  display: block;
 }
 
 /*--------------------SHIRT CATALOG--------------------- */
@@ -430,4 +419,12 @@ body {
 .choose-topic:hover {
   background-color: #3A3126;
   color:#A9C980;
+}
+
+/*--------------------ALERT--------------------- */
+
+#formAlert{
+  background-color: #F9F5F0;
+  color:#3A3126;
+  padding: 20px;
 }
