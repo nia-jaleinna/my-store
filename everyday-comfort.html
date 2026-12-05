@@ -33,13 +33,15 @@
 
         <dialog class="drawer drawer-end" tabindex="-1" id="mainNav" aria-labelledby="mainNavLabel">
 
-      <div class="drawer-header">
+        <div class="drawer-header d-flex align-items-center justify-content-between">
+            <h5 class="drawer-title" id="mainNavLabel">
+                <img src="./logo-img/Primary.png" alt="KalapaTEE" class="drawer-logo">
+            </h5>
 
-        <h5 class="drawer-title" id="mainNavLabel">Menu</h5>
-
-        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
-
-      </div>
+            <button type="button" class="drawer-close" data-bs-dismiss="drawer" aria-label="Close">
+                <img src="./icon-img/close-dark.png" alt="" class="drawer-close-icon ms-auto">
+            </button>
+        </div>
 
       <div class="drawer-body">
         <ul class="nav navbar-nav md:ms-auto">
@@ -50,266 +52,271 @@
           <li class="nav-item"><a class="nav-link" href="contact-us.html">Contact Us</a>
           <li class="nav-item">
             <a class="nav-link" href="settings.html"> 
-                      <img src="./icon-img/settings-dark.png" 
+                    <img src="./icon-img/settings-dark.png" 
                         alt="Settings"
                         width="50px"
-                        height="50px">
-            </a></li>
+                        height="50px"
+                        class="settings-icon">
+                    <span class="settings-text">Settings</span>
+            </a>
+          </li>
         </ul>
       </div>
     </dialog>
   </div>
   </nav>
 
-    <main class="container mx-8 my-8 ">
-        <div class="row row-cols-3">
+    <main class="container my-8 md:mx-8">
 
-            <!-- back button -->
-            <div class="md:col-2">
-                <div>
-                    <a href="shop.html">
-                        <img src="./icon-img/arrowleft-dark.png"
-                            alt="Back"
-                            width="50px"
-                            height="50px">
-                    </a>
-                </div>
-            </div>
+  <div class="row">
 
-            <!-- image -->
-            <div class="md:col-5">
-                <div class="card light-bgcolor">
-                    <img src="./images/EverydayComfortTee.png"
-                    alt="Everyday Comfort Tee"
-                    class="mx-4 my-4">
-                </div>
-            </div>
-
-            <!-- info about the shirt -->
-            <div class="md:col-5">
-
-                <div class="mx-4 my-4">
-                    <h1 class="header-font">
-                        Everyday Comfort Tee
-                    </h1>
-                </div>
-
-                <div class="mx-4 my-4">
-                    <p class="body-font">
-                        A plain, comfortable tee designed for everyday wear.
-                    </p>
-                </div>
-
-                <div class="mx-4 mt-4 mb-12">
-                    <h3 class="header-font">
-                        P 499
-                    </h3>
-                </div>
-
-                <hr class="dark-color">
-
-                <div class="form-field mx-4">
-                <label class="header-font text-lg">Choose Size:</label>
-                <button class="form-control combobox-toggle shirt-selectsize" type="button"
-                    data-bs-toggle="combobox"
-                    data-bs-name="option"
-                    data-bs-placeholder="Select size here...">
-                    <span class="combobox-value plainbody-font">Select size here...</span>
-                    <img src="./icon-img/arrowdown-dark.png"
-                    width="25px"
-                    height="25px">
-                </button>
-                <div class="menu plainbody-font dark-bgcolor">
-                    <button class="menu-item" type="button" data-bs-value="1">XS</button>
-                    <button class="menu-item" type="button" data-bs-value="2">S</button>
-                    <button class="menu-item" type="button" data-bs-value="3">M</button>
-                    <button class="menu-item" type="button" data-bs-value="4">L</button>
-                    <button class="menu-item" type="button" data-bs-value="5">XL</button>
-                    <button class="menu-item" type="button" data-bs-value="6">XXL</button>
-                </div>
-                <div class="form-text body-font text-xs mx-2 mb-4 text-end">*Choose only one size from the menu above.</div>
-                </div>
-
-                <!-- Quantity -->
-                    <div class="mx-4 mt-4 col cols-row-2 order-form"
-                        data-price="499">
-
-                        <label for="quantity"
-                            class="form-label text-lg header-font col-4" id="size">
-                            Quantity:
-                        </label>
-
-                        <div class="input-group col-4">
-
-                            <!-- Decrease Button -->
-                            <button type="button"
-                                    class="btn btn-lg dark-color primary-bgcolor quantity-btn decrease">
-
-                                <img src="./icon-img/minus-dark.png"
-                                    alt="decrease quantity"
-                                    width="30"
-                                    height="30">
-
-                            </button>
-
-                            <!-- Quantity Input -->
-                            <input type="number"
-                                id="quantity"
-                                name="quantity"
-                                class="form-control text-center primary-bgcolor dark-color border-0"
-                                value="1"
-                                min="1"
-                                max="99"
-                                required>
-
-                            <!-- Increase Button -->
-                            <button type="button"
-                                    class="btn btn-lg dark-color primary-bgcolor quantity-btn increase">
-                                <img src="./icon-img/plus-dark.png"
-                                    alt="increase quantity"
-                                    width="30"
-                                    height="30">
-                            </button>
-
-                        </div>
-
-                        <div class="header-font text-end mt-12 mb-4 mx-4">
-                            <h4>Total Price</h4>
-                            <h4 class="total-price">₱499.00</h4>
-                        </div>
-
-                        <hr class="dark-color">
-
-                    </div>
-
-        </div>
-    </main>
-  
-    <section class="section-wrapper mx-12 g-0">
-        <div>
-
-            <div class="container">
-                <h2 class="header-font">
-                    Customer Information
-                </h2>
-            </div>
-
-            <hr class="dark-color">
-
-            <!-- Name -->
-             <form id="orderForm"
-                class="needs-validation"
-                data-product="Everyday Comfort Tee"
-                data-price="499"
-                novalidate>
-
-                <div class="form-field mb-8 dark-color">
-                    <label for="fieldTextDesc" class="form-label header-font text-lg">Username</label>
-                    <input type="text" class="form-control light-bgcolor dark-color body-font" id="fieldTextDesc" required>
-                </div>
-
-                <!-- E-mail Address -->
-                <div class="form-field mb-8">
-                    
-                        <div class="form-field flex-1">
-                            <label for="fieldValidateEmail" class="form-label header-font text-lg">Email address</label>
-                            <input type="email" class="form-control light-bgcolor dark-color body-font" id="fieldValidateEmail" placeholder="name@example.com" required>
-                            <div class="invalid-feedback body-font warning-color">Please enter a valid email address.</div>
-                            <div class="valid-feedback body-font">Looks good!</div>
-                        </div>
-
-                        <div class="form-field mx-4 dark-color">
-                            <input type="checkbox" id="fieldValidateCheck" class="check dark-bgcolor body-font" required>
-                            <div class="form-field-content primary-color">
-                            <label for="fieldValidateCheck" class="body-font text-sm">
-                                    Agree to
-                                        <a href="privacy-and-terms.html" class="dark-color">
-                                            terms and conditions
-                                        </a>.
-                            </label>
-                            <div class="invalid-feedback body-font warning-color">You must agree before submitting.</div>
-                            </div>
-                        </div>
-
-                
-                </div>
-
-                <!-- Contact Number -->
-                <div class="form-field mb-8">
-                    
-                        <div class="form-field">
-                            <label for="typePhone" class="form-label header-font text-lg">Contact Number</label>
-
-                            <input type="tel" class="form-control body-font light-bgcolor dark-color" id="typePhone" placeholder="09XXXXXXXXX" pattern="[0-9]{11}" minlength="11" maxlength="11" inputmode="tel" required>
-                            
-                            <div class="invalid-feedback body-font warning-color">Input a valid contact number.</div>
-                        </div>
-                   
-                </div>
-
-                <!-- Address -->
-                    <div class="form-field mb-8">
-                        <label for="fieldTextarea" class="form-label header-font text-lg">Delivery Address</label>
-                        <textarea class="form-control light-bgcolor dark-color body-font" id="fieldTextarea" rows="3"></textarea>
-                            <div class="form-text body-font text-sm mx-4">
-                                *Be sure to include relevant details.
-                            </div>
-                    </div>
-
-                <!-- Order Now -->
-                <div class="container-fluid"> 
-                    <button type="submit" class="btn-solid btn-lg body-font button-font">
-                        ORDER NOW →
-                    </button>
-                </div>
-
-
-            </form>
-        </div>
-    </section>
-
-  <!-- Footer -->
-<footer class="dark-bgcolor px-4 py-8">
-    <div class="container-fluid">
-        <div class="row align-items-center justify-content-center text-center"> 
-
-            <!-- Logo and Copyright -->
-            <div class="col-3 col-md-4 mb-4 mb-md-0 d-flex flex-column align-items-center">
-                <img src="./logo-img/Primary (White).png"
-                     alt="KalapaTEE Logo"
-                     width="170"
-                     height="auto">
-                <p class="text-xs body-font light-color mb-0 mt-2">
-                    All Rights Reserved
-                </p>
-            </div>
-
-            <!-- Catchphrase -->
-            <div class="col-6 col-md-4 mb-4 mb-md-0">
-                <h5 class="header-font primary-color text-xl">
-                    "From the Sky, to Your Bahay."
-                </h5>
-                <h6 class="body-font light-color text-xs mb-0">
-                    Comfort, creativity, and Filipino identity in every design.
-                </h6>
-            </div>
-
-            <!-- Privacy and Terms Button -->
-            <div class="col-3 col-md-4 d-flex justify-content-center">
-                <a href="privacy-and-terms.html"
-                   class="header-font btn btn-solid button-font2 dark-color">
-                    Privacy and Terms
-                </a>
-            </div>
-
-        </div>
+    <!-- Back button -->
+    <div class="col-12 md:col-2 mb-6">
+      <a href="shop.html">
+        <img src="./icon-img/arrowleft-dark.png" alt="Back" width="40" height="40">
+      </a>
     </div>
+
+    <!-- image -->
+    <div class="col-12 md:col-5 d-none md:d-block">
+      <div class="card light-bgcolor p-4">
+        <img src="./images/EverydayComfortTee.png" alt="Everyday Comfort Tee" class="img-fluid">
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div class="col-12 md:col-5">
+
+      <!-- Tshirt proper -->
+      <div class="py-5"></div>
+
+      <div class="d-flex justify-content-between align-items-baseline gap-3 mx-4 mb-6">
+        <h1 class="header-font mb-0">Everyday Comfort Tee</h1>
+        <h3 class="header-font mb-0 text-nowrap">P 499</h3>
+      </div>
+
+      <div class="mx-4 my-4">
+        <p class="body-font text-sm">
+          A plain, comfortable tee designed for everyday wear.
+        </p>
+      </div>
+
+      <div class="d-block md:d-none mb-4">
+        <div class="card light-bgcolor p-4">
+          <img src="./images/EverydayComfortTee.png" alt="Everyday Comfort Tee" class="img-fluid">
+        </div>
+      </div>
+
+      <hr class="dark-color">
+
+      <!-- size -->
+      <div class="form-field mx-4">
+        <label class="header-font text-lg">Choose Size:</label>
+        <button id="sizeToggle" class="form-control combobox-toggle shirt-selectsize" type="button"
+                data-bs-toggle="combobox"
+                data-bs-name="option"
+                data-bs-placeholder="Select size here...">
+          <span class="combobox-value plainbody-font">Select size here...</span>
+          <img src="./icon-img/arrowdown-dark.png" alt="" width="25" height="25">
+        </button>
+
+        <div class="menu plainbody-font dark-bgcolor">
+          <button class="menu-item" type="button" data-bs-value="1">XS</button>
+          <button class="menu-item" type="button" data-bs-value="2">S</button>
+          <button class="menu-item" type="button" data-bs-value="3">M</button>
+          <button class="menu-item" type="button" data-bs-value="4">L</button>
+          <button class="menu-item" type="button" data-bs-value="5">XL</button>
+          <button class="menu-item" type="button" data-bs-value="6">XXL</button>
+        </div>
+
+        <div class="invalid-feedback body-font warning-color"></div>
+
+        <div class="form-text body-font text-xs mx-2 mb-4 text-end">*Choose only one size from the menu above.</div>
+      </div>
+
+      <!-- Quantity -->
+      <div class="mx-4 mt-4 product-options">
+
+        <label for="quantity" class="form-label text-lg header-font">
+          Quantity:
+        </label>
+
+        <div class="input-group">
+
+          <!-- Decrease Button -->
+          <button type="button"
+                  class="btn btn-lg dark-color primary-bgcolor quantity-btn decrease">
+            <img src="./icon-img/minus-dark.png"
+                 alt="decrease quantity"
+                 width="30"
+                 height="30">
+          </button>
+
+          <!-- Quantity Input -->
+          <input type="number"
+                 id="quantity"
+                 name="quantity"
+                 class="form-control text-center primary-bgcolor dark-color border-0"
+                 value="1"
+                 min="1"
+                 max="99"
+                 required>
+
+          <!-- Increase Button -->
+          <button type="button"
+                  class="btn btn-lg dark-color primary-bgcolor quantity-btn increase">
+            <img src="./icon-img/plus-dark.png"
+                 alt="increase quantity"
+                 width="30"
+                 height="30">
+          </button>
+
+        </div>
+
+        <!-- Total Price -->
+        <div class="header-font text-end mt-12 mb-4 mx-4">
+          <h4>Total Price</h4>
+          <h4 class="total-price">₱499.00</h4>
+        </div>
+
+        <hr class="dark-color">
+
+      </div>
+
+    </div>
+
+  </div>
+</main>
+  
+   <section class="section-wrapper mx-12 g-0">
+  <div>
+    <div class="container">
+      <h2 class="header-font">Customer Information</h2>
+    </div>
+
+    <hr class="dark-color">
+
+    <form class="order-form"
+          data-product="Everyday Comfort Tee"
+          data-price="499"
+          novalidate>
+
+      <!-- Name -->
+      <div class="form-field mb-8 dark-color">
+        <label for="customerName" class="form-label header-font text-lg">Username</label>
+        <input type="text" class="form-control light-bgcolor dark-color body-font"
+               id="customerName" required>
+        <div class="invalid-feedback body-font warning-color"></div>
+      </div>
+
+      <!-- E-mail and Agree -->
+      <div class="form-field mb-8">
+        <div class="form-field flex-1">
+          <label for="customerEmail" class="form-label header-font text-lg">Email address</label>
+          <input type="email" class="form-control light-bgcolor dark-color body-font"
+                 id="customerEmail" placeholder="name@example.com" required>
+          <div class="invalid-feedback body-font warning-color"></div>
+        </div>
+
+        <div class="form-field mx-4 dark-color">
+          <input type="checkbox" id="agreeTerms" class="check dark-bgcolor body-font" required>
+          <div class="form-field-content primary-color">
+            <label for="agreeTerms" class="body-font text-sm">
+              Agree to
+              <a href="privacy-and-terms.html" class="dark-color">terms and conditions</a>.
+            </label>
+            <div class="invalid-feedback body-font warning-color"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Number -->
+      <div class="form-field mb-8">
+        <div class="form-field">
+          <label for="customerPhone" class="form-label header-font text-lg">Contact Number</label>
+          <input type="tel" class="form-control body-font light-bgcolor dark-color"
+                 id="customerPhone" placeholder="09XXXXXXXXX"
+                 maxlength="11" inputmode="numeric" required>
+          <div class="invalid-feedback body-font warning-color"></div>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div class="form-field mb-8">
+        <label for="customerAddress" class="form-label header-font text-lg">Delivery Address</label>
+        <textarea class="form-control light-bgcolor dark-color body-font"
+                  id="customerAddress" rows="3" required></textarea>
+        <div class="invalid-feedback body-font warning-color"></div>
+        <div class="form-text body-font text-sm mx-4">
+          *Be sure to include relevant details.
+        </div>
+      </div>
+
+      <!-- Order Now -->
+      <div class="container-fluid">
+        <button type="submit" class="btn-solid btn-lg body-font button-font">
+          ORDER NOW →
+        </button>
+        <p class="form-status body-font text-sm mt-3 mb-0" role="status"></p>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<!-- Popup -->
+<dialog id="formAlert" class="box p-4" aria-labelledby="formAlertTitle">
+  <h3 id="formAlertTitle" class="header-font">Oops! Check your order</h3>
+  <p id="formAlertMessage" class="body-font"></p>
+  <ul id="formAlertList" class="body-font text-start"></ul>
+  <form method="dialog" class="text-end">
+    <button class="btn-solid btn-lg body-font button-font">OK</button>
+  </form>
+</dialog>
+
+ <!-- Footer -->
+<footer class="dark-bgcolor px-4 py-8">
+  <div class="container-fluid">
+    <div class="row align-items-center text-center">
+
+      <!-- Catchphrase -->
+      <div class="col-12 md:col-4 order-1 md:order-2 mb-4 md:mb-0">
+        <h5 class="header-font primary-color text-xl">
+          "From the Sky, to Your Bahay."
+        </h5>
+        <h6 class="body-font light-color text-xs mb-0">
+          Comfort, creativity, and Filipino identity in every design.
+        </h6>
+      </div>
+
+      <!-- Logo and Copyright -->
+      <div class="col-6 md:col-4 order-2 md:order-1 d-flex flex-column align-items-center">
+        <img src="./logo-img/Primary (White).png"
+             alt="KalapaTEE Logo"
+             width="170"
+             class="img-fluid">
+        <p class="text-xs body-font light-color mb-0 mt-2">
+          All Rights Reserved
+        </p>
+      </div>
+
+      <!-- Privacy and Terms -->
+      <div class="col-6 md:col-4 order-3 d-flex justify-content-center">
+        <a href="privacy-and-terms.html"
+           class="header-font btn btn-solid button-font2 dark-color">
+          Privacy and Terms
+        </a>
+      </div>
+
+    </div>
+  </div>
 </footer>
+
 
   <!-- BOOTSTRAP JAVASCRIPT -->
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 
-  <!-- SHOP ORDER JAVASCRIPT -->
+<!-- SHOP ORDER JAVASCRIPT -->
  <script src="js/shop-order.js"></script>
 
 </body>
