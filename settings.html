@@ -68,102 +68,104 @@
 
 <main class="dark-color mx-4">
 
-  <!-- Settings -->
-   <div class="mx-10 my-8">
-    <h1 class="header-font">Settings</h1>
-   </div>
+<!-- Settings -->
+<div class="mx-10 my-8">
+  <h1 class="header-font">Settings</h1>
+</div>
 
-   <!-- Font Size Box-->
-    <div class="container box">
+<!-- Font Size Box -->
+<div class="container box">
 
-    <!-- Font Size -->
-     <div class="row rows-col-2 mx-4 my-6">
-        <!-- Label -->
-        <div class="col-8">
-          <h1 class="header-font text-2xl">Font Size</h1>
-          <p class="body-font text-sm">This is where you adjust the size of the words in the website.</p>
-        </div>
+  <!-- Font Size -->
+  <div class="row align-items-center mx-4 my-6">
 
-        <!-- Toggle -->
-        <div class="col-4 body-font setting-sizefont">
+    <!-- Label -->
+    <div class="col-12 md:col-8">
+      <h2 class="header-font text-2xl mb-4">Font Size</h2>
+      <p class="body-font text-sm mb-6">
+        This is where you adjust the size of the words in the website.
+      </p>
+    </div>
 
-          <label for="range2" class="form-label"></label>
+    <!-- Slider -->
+    <div class="col-12 md:col-4 mt-3 md:mt-0 body-font setting-sizefont">
 
-          <div class="form-range">
-          <input type="range" class="form-range-input" min="0" max="2" id="range2" list="tickList">
-          </div>
+      <label for="range2" class="visually-hidden">Font size</label>
 
-          <div id="tickList" class="d-flex justify-content-between dark-color">
-              <span class="text-sm my-2">Small</span>
-              <span class="text-sm my-2">Default</span>
-              <span class="text-sm my-2">Large</span>
-            </div>
+      <div class="form-range">
+        <input type="range" class="form-range-input" min="0" max="2" id="range2">
+      </div>
 
-          </div>
-        </div>
-      
+      <div id="tickList" class="d-flex justify-content-between dark-color">
+        <span class="text-sm my-2">Small</span>
+        <span class="text-sm my-2">Default</span>
+        <span class="text-sm my-2">Large</span>
+      </div>
 
-        <hr class="dark-color mx-4 my-4">
+    </div>
+  </div>
 
-      <!-- Font Size Shortcut -->
-         <div class="row rows-col-2 mx-4 my-6">
+  <hr class="dark-color mx-4 my-4">
 
-         <!-- Label -->
-          <div class="col-8">
-            <h1 class="header-font text-2xl">Font Size Shortcut</h1>
-            <p class="body-font text-sm">This allows you to change the font size anytime while you browse.</p>
-          </div>
-          
-          <!-- Switch -->
-            <div class="col-4 form-field d-flex flex-column align-items-center justify-content-center text-center">
-              
-              <div class="switch switch-lg mb-2">
-                <input type="checkbox" value="" id="switch" role="switch" class="form-check-input" aria-label="Toggle switch">
-              </div>
+  <!-- Font Size Shortcut -->
+  <div class="row align-items-center mx-4 my-6">
 
-              <!-- Label placed at the bottom -->
-              <label for="switch" id="switchLabel" class="body-font text-sm">It's currently off!</label>
-            </div>
+    <!-- Label -->
+    <div class="col-8">
+      <h2 class="header-font text-2xl mb-4">Font Size Shortcut</h2>
+      <p class="body-font text-sm mb-0">
+        This allows you to change the font size anytime while you browse.
+      </p>
+    </div>
 
-        </div>
+    <!-- Switch -->
+    <div class="col-4 form-field d-flex flex-column align-items-center justify-content-center text-center">
+
+      <div class="switch switch-lg mb-2">
+        <input type="checkbox" value="" id="switch" role="switch" class="form-check-input" aria-label="Toggle switch">
+      </div>
+
+      <label for="switch" id="switchLabel" class="body-font text-sm">It's currently off!</label>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Website Media Box -->
+<div class="container box my-6">
+
+  <div class="row align-items-center mx-4 my-6">
+
+    <!-- Label -->
+    <div class="col-12 md:col-8">
+      <h2 class="header-font text-2xl mb-4">Website Media</h2>
+      <p class="body-font text-sm mb-6">
+        This is where you change the media shown in the website. Changing the option may improve loading times.
+      </p>
+    </div>
+
+    <!-- Combobox -->
+    <div class="col-12 md:col-4 mt-3 md:mt-0 form-field">
+
+      <button class="form-control combobox-toggle light-bgcolor dark-color" type="button"
+              data-bs-toggle="combobox"
+              data-bs-name="option">
+        <span class="combobox-value plainbody-font">Allow all media</span>
+        <img src="./icon-img/arrowdown-dark.png" alt="" width="25" height="25">
+      </button>
+
+      <div class="menu plainbody-font dark-bgcolor">
+        <button class="menu-item" type="button" data-bs-value="1">Allow all media</button>
+        <button class="menu-item" type="button" data-bs-value="2">No Videos</button>
+        <button class="menu-item" type="button" data-bs-value="3">Only Images</button>
+      </div>
 
     </div>
 
   </div>
 
-  <!-- Website Media -->
-   <div class="container box my-6">
-
-             <div class="row rows-col-2 mx-4 my-6">
-
-         <!-- Label -->
-          <div class="col-8">
-            <h1 class="header-font text-2xl mb-6">Website Media</h1>
-            <p class="body-font text-sm">This is where you change the media shown in the website. Changing the option may improve loading times.</p>
-          </div>
-          
-          <!-- Combo Box -->
-            <div class="col-4 form-field  d-flex flex-column align-items-center justify-content-center text-center">
-              <label></label>
-                <button class="form-control combobox-toggle light-bgcolor dark-color" type="button"
-                    data-bs-toggle="combobox"
-                    data-bs-name="option">
-                    <span class="combobox-value plainbody-font">Allow all media</span>
-                    <img src="./icon-img/arrowdown-dark.png"
-                    width="25px"
-                    height="25px">
-                </button>
-                <div class="menu plainbody-font dark-bgcolor">
-                    <button class="menu-item" type="button" data-bs-value="1">Allow all media</button>
-                    <button class="menu-item" type="button" data-bs-value="2">No Videos</button>
-                    <button class="menu-item" type="button" data-bs-value="3">Only Images</button>
-                </div>
-            </div>
-
-        </div>
-
-
-   </div>
+</div>
 
 </main>
 
